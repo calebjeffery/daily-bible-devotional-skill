@@ -20,7 +20,7 @@ A multilingual guided daily Scripture devotional delivered in the voice of a pas
     - For English, use the **NLT** (New Living Translation). For other languages, use YouVersion's primary natural, readable translation in that language (or note the version used, and include NLT if requested).
     - Anchor to the user's current local date.
     - Run targeted web searches including the exact local date (for example, `"<Month Day, Year>" "Verse of the Day" site:bible.com`, localized `bible.com/<lang>/verse-of-the-day` pages, or YouVersion Verse of the Day reading plans) to confirm the exact reference for that calendar day rather than relying solely on cached landing pages that may still display the previous day.
-    - Verify the exact wording of the verse and its surrounding context in the target translation, plus the original Koine Greek (NT) or Masoretic Hebrew (OT) text.
+    - Verify the exact wording of the verse and its surrounding context in the target translation, plus the original verse’s author language
 
 2.  **Generate all three audio clips and encode them to MP3:**
     - Expand `text_to_speech:generate_speech` if not yet loaded, then generate all three warm, unhurried pastoral audio clips in parallel:
