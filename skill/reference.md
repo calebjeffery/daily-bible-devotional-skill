@@ -36,7 +36,7 @@ Verify:
 
 1. The verse wording in the target translation
 2. The surrounding context passage in the same translation
-3. Masoretic Hebrew for the Old Testament, or Koine Greek for the New Testament
+3. The original verse’s author language
 
 Do not invent Hebrew or Greek. If a source cannot be confirmed, say so and stop before the word table and original-language audio.
 
