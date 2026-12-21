@@ -45,7 +45,7 @@ The skill text names Gemini-style tools (`text_to_speech:generate_speech`, `goog
 ## Repository layout
 
 ```
-daily-bible-devotional/
+daily-bible-devotional-skill/
 ├── README.md
 ├── LICENSE
 ├── skill/
