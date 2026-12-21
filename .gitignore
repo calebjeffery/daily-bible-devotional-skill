@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+.scratch/
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+artifacts/
+*.wav

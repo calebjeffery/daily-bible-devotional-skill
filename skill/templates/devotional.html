@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}" dir="{{DIR}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f1e8;
+      --paper: #fffdf8;
+      --ink: #2a241c;
+      --muted: #6b6156;
+      --line: #e4d9c8;
+      --accent: #7a4b2a;
+      --chip: #efe4d4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161310;
+        --paper: #211c17;
+        --ink: #f3ece2;
+        --muted: #b7aa9b;
+        --line: #3a322a;
+        --accent: #e0b089;
+        --chip: #2c261f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 46rem;
+      margin: 0 auto;
+      padding: 1.5rem 1.1rem 3rem;
+    }
+    header { margin-bottom: 1.5rem; }
+    .kicker {
+      font-family: ui-sans-serif, system-ui, sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    h1 { font-size: 1.8rem; line-height: 1.25; margin: 0.3rem 0; }
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 0.7rem;
+      color: var(--accent);
+    }
+    h3 { font-size: 1rem; margin: 1rem 0 0.4rem; }
+    section {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      padding: 1.1rem 1.15rem 1.2rem;
+      margin: 0 0 1rem;
+    }
+    .meta, .counts, .listen {
+      font-family: ui-sans-serif, system-ui, sans-serif;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .verse {
+      font-size: 1.25rem;
+      margin: 0.4rem 0 0.9rem;
+    }
+    audio { width: 100%; margin: 0.35rem 0 0.2rem; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: ui-sans-serif, system-ui, sans-serif;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      text-align: start;
+      padding: 0.45rem 0.35rem;
+      vertical-align: top;
+    }
+    th { color: var(--muted); font-weight: 600; }
+    .chip {
+      display: inline-block;
+      background: var(--chip);
+      border-radius: 999px;
+      padding: 0.15rem 0.6rem;
+      margin-inline-end: 0.35rem;
+    }
+    .original { font-size: 1.2rem; }
+    footer {
+      color: var(--muted);
+      font-family: ui-sans-serif, system-ui, sans-serif;
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="kicker">{{DATE_LABEL}}</div>
+      <h1>{{TITLE}}</h1>
+      <p class="meta">{{REFERENCE}} · {{TRANSLATION}}</p>
+    </header>
+
+    <section>
+      <h2>{{LABEL_VERSE}}</h2>
+      <p class="verse">{{VERSE_TEXT}}</p>
+      <p class="listen">{{LABEL_LISTEN}}</p>
+      {{VERSE_AUDIO}}
+    </section>
+
+    <section>
+      <h2>{{LABEL_CONTEXT}}</h2>
+      <p>{{CONTEXT_TEXT}}</p>
+      <h3>{{LABEL_THEOLOGY}}</h3>
+      <p>{{THEOLOGICAL_FRAME}}</p>
+      <h3>{{LABEL_PSYCHOLOGY}}</h3>
+      <p>{{PSYCHOLOGICAL_LENS}}</p>
+    </section>
+
+    <section>
+      <h2>{{LABEL_ORIGINAL}} · {{ORIGINAL_LANGUAGE_NAME}}</h2>
+      <p class="original">{{ORIGINAL_TEXT}}</p>
+      <p class="meta">{{TRANSLITERATION}}</p>
+      <p class="counts">
+        <span class="chip">{{LABEL_TOKENS}}: {{TOKEN_COUNT}}</span>
+        <span class="chip">{{LABEL_UNIQUE_ROOTS}}: {{UNIQUE_ROOT_COUNT}}</span>
+      </p>
+      <p class="listen">{{LABEL_LISTEN}}</p>
+      {{ORIGINAL_AUDIO}}
+      {{WORD_TABLE}}
+    </section>
+
+    <section>
+      <h2>{{LABEL_LITERAL}}</h2>
+      <p>{{EXPANDED_LITERAL}}</p>
+      <p class="listen">{{LABEL_LISTEN}}</p>
+      {{LITERAL_AUDIO}}
+    </section>
+
+    <section>
+      <h2>{{LABEL_REFLECTION}}</h2>
+      <p>{{REFLECTION}}</p>
+    </section>
+
+    <footer>{{REFERENCE}} · {{TRANSLATION}}</footer>
+  </main>
+</body>
+</html>
